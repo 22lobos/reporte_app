@@ -34,6 +34,13 @@
             <artifactId>spring-boot-starter-web</artifactId>
         </dependency>
 
+        <dependency>
+    <groupId>mysql</groupId>
+    <artifactId>mysql-connector-j</artifactId>
+    <version>8.3.0</version>
+</dependency>
+
+
         <!-- Validaciones (si quieres usar @Valid, @NotNull, etc.) -->
         <dependency>
             <groupId>org.springframework.boot</groupId>
